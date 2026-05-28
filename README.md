@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Puneet Kumar, a BSc (Medical) graduate from Himachal Pradesh specializing in Data Science (AI/ML) and Cloud Computing. <br>Skilled in Python, SQL, Machine Learning, and AWS.<br>Libraries : NumPy, Pandas, Matplotlib.<br>Databases : PostgreSQL, MySQL.<br>Cloud & DevOps : AWS, Docker, Kubernetes, Git / Github, Grafana, Linux.<br> I'm passionate about building scalable data pipelines and deploying ML models on cloud platforms.
+I'm Puneet Kumar, from Himachal Pradesh specializing in Data Science (AI/ML) and Cloud Computing. <br>Skilled in Python, SQL, Machine Learning, and AWS.<br>Libraries : NumPy, Pandas, Matplotlib.<br>Databases : PostgreSQL, MySQL.<br>Cloud & DevOps : AWS, Docker, Kubernetes, Git / Github, Grafana, Linux.<br> I'm passionate about building scalable data pipelines and deploying ML models on cloud platforms.
 
 
 ## 🌐 Socials:
